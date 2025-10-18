@@ -1,0 +1,29 @@
+:root{--bg:#0b1020;--panel:#0f152b;--muted:#8a93ad;--text:#e4e8f5;--accent:#4f8cff;--amber:#ffb020;--card:#121938}
+*{box-sizing:border-box}
+html,body{padding:0;margin:0;height:100%}
+body{background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Arial,Apple Color Emoji,Segoe UI Emoji}
+.container{max-width:980px;margin:0 auto;padding:24px}
+.site-header{background:rgba(255,255,255,0.03);border-bottom:1px solid rgba(255,255,255,0.06);position:sticky;top:0;backdrop-filter:blur(6px);z-index:10}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{color:var(--text);text-decoration:none;font-weight:700}
+.nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+.nav a:hover{color:var(--text)}
+.site-footer{border-top:1px solid rgba(255,255,255,0.06);margin-top:48px}
+.grid{display:grid}
+.gap-16{gap:16px}
+.panel{background:var(--panel);border:1px solid rgba(255,255,255,0.06);border-radius:12px;padding:16px}
+.label{display:block;margin-bottom:8px;color:var(--muted)}
+.textarea{width:100%;background:var(--card);border:1px solid rgba(255,255,255,0.08);border-radius:8px;color:var(--text);padding:12px}
+.row{display:flex;align-items:center;gap:12px;margin-top:12px}
+.btn{background:var(--accent);border:none;color:#fff;padding:10px 14px;border-radius:8px;font-weight:600;cursor:pointer}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.lead{color:var(--muted);font-size:14px}
+.muted{color:var(--muted)}
+.error{color:#ff6b6b}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:12px}
+.card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.badge{background:rgba(255,255,255,0.08);color:var(--text);padding:2px 8px;border-radius:999px;font-size:12px}
+.badge-blue{background:#1c2d5f}
+.badge-amber{background:#4f3b1a}
+.prewrap{white-space:pre-wrap;word-wrap:break-word}

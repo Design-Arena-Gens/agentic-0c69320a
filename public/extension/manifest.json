@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "MailMind AI",
+  "description": "Intelligent email assistant for scheduling insights in Gmail and Outlook",
+  "version": "1.0.0",
+  "action": {
+    "default_title": "MailMind AI"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.live.com/*",
+    "https://agentic-0c69320a.vercel.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.live.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  }
+}
